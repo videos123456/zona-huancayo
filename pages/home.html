@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zona Joven Huancayo</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/auth.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- EFECTOS -->
+<div class="bg-glow purple"></div>
+<div class="bg-glow blue"></div>
+<div id="particles"></div>
+
+<div class="main-container">
+
+    <div class="hero">
+
+        <div class="logo-tag">
+            🔥 Zona Joven Huancayo
+        </div>
+
+        <h1>
+            Elige una sección
+        </h1>
+
+        <p>
+            Explora la comunidad juvenil de Huancayo.
+        </p>
+
+        <div class="cards-preview">
+
+            <div class="preview-card" onclick="goTo('confesiones')">
+                💌
+                <span>Confesiones</span>
+            </div>
+
+            <div class="preview-card" onclick="goTo('amistades')">
+                🫂
+                <span>Busca amistades</span>
+            </div>
+
+            <div class="preview-card" onclick="goTo('sorteos')">
+                🎁
+                <span>Sorteos</span>
+            </div>
+
+            <div class="preview-card" onclick="goTo('votaciones')">
+                🏫
+                <span>Vota tu colegio</span>
+            </div>
+
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            Cerrar sesión
+        </button>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+<p>© Andrea 2026 — Todos los derechos reservados</p>
+</footer>
+
+<script type="module" src="../js/home.js"></script>
+<script src="../js/effects.js"></script>
+
+</body>
+</html>

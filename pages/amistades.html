@@ -1,0 +1,59 @@
+<body>
+
+<div id="particles"></div>
+<div class="bg-glow purple"></div>
+<div class="bg-glow blue"></div>
+
+<div class="top-bar">
+
+  <div class="top-left">🫂 Amistades</div>
+
+  <div class="top-right">
+    <button onclick="location.href='./home.html'">🏠 Inicio</button>
+    <button onclick="history.back()">⬅ Atrás</button>
+    <button onclick="logout()">🚪 Salir</button>
+  </div>
+
+</div>
+
+<div class="main-container topbar-space">
+
+  <div class="hero">
+
+    <div class="logo-tag">🫂 Amistades</div>
+
+    <h1>Tu perfil</h1>
+
+    <p>Crea o actualiza tu perfil</p>
+
+    <div class="login-card">
+
+      <input id="nombre" disabled>
+
+      <select id="genero">
+        <option value="">Género</option>
+        <option value="varon">Varón</option>
+        <option value="mujer">Mujer</option>
+      </select>
+
+      <input id="edad" type="number" placeholder="Edad">
+      <input id="descripcion" placeholder="Descripción">
+
+      <button onclick="publicarPerfil()">Publicar</button>
+
+    </div>
+
+    <div id="listaPerfiles"></div>
+
+  </div>
+
+</div>
+
+<footer class="footer">
+<p>© 2026 Zona Joven</p>
+</footer>
+
+<script type="module" src="../js/amistades.js"></script>
+<script src="../js/effects.js"></script>
+
+</body>

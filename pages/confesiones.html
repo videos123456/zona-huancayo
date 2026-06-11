@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Confesiones - Zona Joven</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/confesiones.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- EFECTOS -->
+<div class="bg-glow purple"></div>
+<div class="bg-glow blue"></div>
+<div id="particles"></div>
+
+<!-- HEADER -->
+<header class="top-bar">
+
+  <div class="logo">
+    💌 Confesiones
+  </div>
+
+  <button class="back-btn" onclick="goHome()">
+    ⬅ Volver
+  </button>
+
+</header>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="main-container">
+
+  <!-- CREAR CONFESIÓN -->
+  <section class="create-confession">
+
+    <h2>Escribe tu confesión</h2>
+
+    <p class="subtitle">
+      Puedes escribir lo que sientes de forma anónima o con tu nombre.
+    </p>
+
+    <textarea
+      id="confesionText"
+      placeholder="Escribe algo aquí..."
+    ></textarea>
+
+    <button class="main-btn" onclick="publicarConfesion()">
+      Publicar 💌
+    </button>
+
+  </section>
+
+  <!-- FILTROS -->
+  <div class="filters">
+
+    <button class="filter active">🔥 Recientes</button>
+    <button class="filter">❤️ Populares</button>
+    <button class="filter">😶 Anónimas</button>
+
+  </div>
+
+  <!-- LISTA DE CONFESIONES -->
+  <section id="listaConfesiones" class="confession-list">
+
+    <!-- CARD EJEMPLO -->
+    <div class="confession-card">
+
+      <div class="confession-header">
+        <span class="user">👤 Anónimo</span>
+        <span class="time">hace 2 min</span>
+      </div>
+
+      <p class="confession-text">
+        Me gusta alguien de mi salón pero no me atrevo a decirlo...
+      </p>
+
+      <div class="confession-actions">
+
+        <button>❤️ 12</button>
+        <button>💬 3</button>
+        <button>🔁</button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+
+<!-- BOTÓN FLOTANTE -->
+<button class="floating-btn" onclick="scrollTop()">
+  ⬆
+</button>
+
+<!-- SCRIPT -->
+<script type="module" src="../js/confesiones.js"></script>
+<script src="../js/effects.js"></script>
+
+</body>
+</html>
